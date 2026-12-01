@@ -18,7 +18,11 @@ fn main() -> Result<(), Box<dyn Error>> {
 
     let result: u32 = sorted.iter().rev().take(3).map(|(id, _)| **id).product();
 
-    println!("{}", result);
+    println!("Part 1: {}", result);
+
+    let result2: u32 = sorted.iter().take(3).map(|(id, _)| **id).product();
+
+    println!("Part 2: {}", result2);
 
     Ok(())
 }
